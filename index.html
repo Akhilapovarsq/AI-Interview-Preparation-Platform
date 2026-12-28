@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Interview Preparation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h2>🤖 InterviewAI</h2>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#practice">Practice</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Prepare Smarter. Interview Better.</h1>
+    <p>Practice interview questions and improve your confidence.</p>
+    <a href="#practice" class="start-btn">Start Practicing</a>
+  </section>
+
+  <main id="practice" class="container">
+    <h2>Interview Practice</h2>
+
+    <label for="category">Select Category</label>
+    <select id="category">
+      <option value="Technical">Technical Interview</option>
+      <option value="HR">HR Interview</option>
+      <option value="General">General Interview</option>
+    </select>
+
+    <div class="card">
+      <p id="question-number">Question 1</p>
+      <h3 id="question">Loading question...</h3>
+
+      <textarea id="answer" placeholder="Type your answer here..."></textarea>
+
+      <button onclick="submitAnswer()">Submit Answer</button>
+      <button class="next-btn" onclick="nextQuestion()">Next Question</button>
+
+      <div id="feedback"></div>
+    </div>
+
+    <div class="progress">
+      <p>Progress: <span id="progress-text">0%</span></p>
+      <div class="progress-bg">
+        <div id="progress-bar"></div>
+      </div>
+    </div>
+  </main>
+
+  <section id="about" class="about">
+    <h2>About InterviewAI</h2>
+    <p>Improve your interview skills through regular practice and feedback.</p>
+  </section>
+
+  <footer>
+    <p>© 2026 InterviewAI | Built with HTML, CSS & JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
